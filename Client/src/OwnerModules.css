@@ -104,12 +104,19 @@
 .owner-module-body> *{min-width:0}
 
 /* Shared collection surfaces and Customer 360 cards. */
-.owner-modules-main .owner-module-body .card,
+.owner-modules-main .owner-module-body .card{
+  color:var(--om-content);
+  background:linear-gradient(150deg,#121d30,#101a2c)!important;
+  border:1px solid var(--om-border)!important;
+  border-radius:var(--engage-card-radius)!important;
+  box-shadow:0 12px 32px rgba(0,0,0,.12)!important;
+}
+
 .owner-modules-main .owner-module-body .owner-delete-dialog{
   color:var(--om-content);
   background:linear-gradient(150deg,#121d30,#101a2c)!important;
   border:1px solid var(--om-border)!important;
-  border-radius:17px!important;
+  border-radius:var(--engage-modal-radius)!important;
   box-shadow:0 12px 32px rgba(0,0,0,.12)!important;
 }
 .owner-modules-main .owner-module-body .card{margin-bottom:17px;overflow:hidden}

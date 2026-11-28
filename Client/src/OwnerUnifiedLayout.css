@@ -196,7 +196,7 @@
   gap:10px!important;
   min-height:158px!important;
   padding:19px!important;
-  border-radius:14px!important;
+  border-radius:var(--engage-card-radius)!important;
   background:var(--owner-dash-surface)!important;
   border:1px solid var(--owner-dash-border)!important;
   box-shadow:none!important;
@@ -247,7 +247,7 @@
   padding:14px 18px;
   background:var(--owner-dash-surface);
   border:1px solid var(--owner-dash-border);
-  border-radius:13px;
+  border-radius:var(--engage-card-radius);
 }
 :root .shell > main.owner-dashboard-main .ehd-secondary-metric-icon {
   display:grid;
@@ -293,7 +293,7 @@
 }
 :root .shell > main.owner-dashboard-main .ehd-panel {
   border:1px solid var(--owner-dash-border)!important;
-  border-radius:14px!important;
+  border-radius:var(--engage-card-radius)!important;
   box-shadow:none!important;
   background:var(--owner-dash-surface)!important;
   color:var(--owner-dash-text)!important;
@@ -331,7 +331,7 @@
   gap:8px;
   min-height:0!important;
   padding:15px!important;
-  border-radius:12px!important;
+  border-radius:var(--engage-card-radius)!important;
   background:var(--owner-dash-inset)!important;
   border:1px solid var(--owner-dash-border)!important;
 }
@@ -373,7 +373,7 @@
   gap:3px 6px;
   min-height:68px!important;
   padding:12px!important;
-  border-radius:10px!important;
+  border-radius:var(--engage-card-radius)!important;
   background:var(--owner-dash-surface)!important;
   border:1px solid var(--owner-dash-border)!important;
 }
@@ -405,7 +405,7 @@
   min-height:40px!important;
   font-size:var(--owner-label)!important;
   font-weight:550!important;
-  border-radius:9px!important;
+  border-radius:var(--engage-control-radius)!important;
 }
 :root .shell > main.owner-dashboard-main .ehd-three-column {
   display:grid!important;
@@ -624,7 +624,7 @@
   margin:2px 0!important;
   gap:10px!important;
   border:1px solid transparent!important;
-  border-radius:9px!important;
+  border-radius:var(--engage-control-radius)!important;
   background:transparent!important;
   box-shadow:none!important;
   transform:none!important;
