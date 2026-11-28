@@ -13,9 +13,9 @@
 }
 .owner-modules-main .owner-module-body .fo-date-picker-trigger {
   display:flex;align-items:center;gap:10px;
-  width:100%;min-height:44px;
+  width:100%;min-height:var(--engage-control-height);
   padding:10px 12px;border:1px solid rgba(135,169,219,.36);
-  border-radius:10px;background:#0e1c32;color:#f4f6ff;
+  border-radius:var(--engage-control-radius);background:#0e1c32;color:#f4f6ff;
   font:600 13px var(--owner-font);
   cursor:pointer;text-align:left;
 }
@@ -32,7 +32,7 @@
   left:0;top:calc(100% + 8px);
   width:min(310px,calc(100vw - 65px));
   padding:12px;border:1px solid rgba(120,169,240,.43);
-  border-radius:14px;background:#152640;color:#edf3ff;
+  border-radius:var(--engage-card-radius);background:#152640;color:#edf3ff;
   box-shadow:0 16px 42px rgba(0,0,0,.47);
 }
 .owner-modules-main .owner-module-body .fo-date-picker-toolbar{
@@ -79,7 +79,7 @@
   margin-top:9px;padding-top:10px;
 }
 .owner-modules-main .owner-module-body .fo-date-picker-actions button{
-  min-height:30px;border:0;border-radius:7px;
+  min-height:var(--engage-control-height);border:0;border-radius:var(--engage-control-radius);
   background:rgba(40,91,161,.3);color:#cce0ff;
   font-size:11px;padding:5px 10px;cursor:pointer;
 }

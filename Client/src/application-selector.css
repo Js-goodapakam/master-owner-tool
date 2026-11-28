@@ -28,7 +28,7 @@
 .application-selector .application-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;width:100%;max-width:none;margin:0 auto}
 .application-selector .application-card{
   display:flex;flex-direction:column;justify-content:flex-start;min-width:0;min-height:263px;padding:22px;
-  border:1px solid rgba(142,155,190,.19);border-radius:17px;background:var(--picker-panel);
+  border:1px solid rgba(142,155,190,.19);border-radius:var(--engage-card-radius);background:var(--picker-panel);
   color:var(--picker-white);box-shadow:0 22px 56px rgba(0,0,0,.21),inset 0 1px rgba(255,255,255,.025);
   backdrop-filter:blur(16px);transition:border-color .18s ease,background .18s ease,transform .18s ease
 }
@@ -58,8 +58,8 @@
 }
 .application-card-commercial{max-width:140px;color:#8fa0c0;font-size:11px;line-height:1.35}
 .application-card-action{
-  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:118px;min-height:38px;
-  padding:0 11px;border:1px solid rgba(68,140,255,.75);border-radius:9px;
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:118px;min-height:var(--engage-control-height);
+  padding:0 11px;border:1px solid rgba(68,140,255,.75);border-radius:var(--engage-control-radius);
   background:linear-gradient(105deg,#155bd6,#2e83f6);color:#fff;font-size:11px;font-weight:650;
   white-space:nowrap;cursor:pointer;box-shadow:0 10px 24px rgba(17,92,221,.2);
   transition:filter .16s ease,transform .16s ease
@@ -101,7 +101,7 @@
   .application-selector .application-card h2{font-size:18px}
   .application-selector-footer{max-width:430px;flex-direction:column;align-items:flex-start;margin-top:22px}
 }
-@media(max-width:380px){.application-selector .application-card-footer{align-items:flex-start}.application-card-action{min-width:110px}}
+@media(max-width:380px){.application-selector .application-card-footer{align-items:flex-start}.application-card-action{min-width:110px;min-height:var(--engage-control-height);}}
 @media(max-height:740px) and (min-width:1151px){
   .application-selector{padding-top:20px;padding-bottom:20px}
   .application-selector-intro{margin-top:20px;margin-bottom:21px}
@@ -134,7 +134,7 @@
   display:flex;flex-direction:column;gap:13px;
   min-width:0;min-height:263px;padding:22px;
   border:1px solid rgba(125,145,188,.18);
-  border-radius:17px;background:rgba(17,21,39,.68);
+  border-radius:var(--engage-card-radius);background:rgba(17,21,39,.68);
 }
 .application-selector-shimmer{
   position:relative;display:block;overflow:hidden;
@@ -151,10 +151,9 @@
   display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;
 }
 .application-selector-retry{
-  border:1px solid rgba(151,182,250,.65);border-radius:8px;
+  border:1px solid rgba(151,182,250,.65);border-radius:var(--engage-control-radius);
   background:rgba(36,76,151,.34);color:#eef5ff;
-  font-size:12px;font-weight:650;padding:8px 14px;cursor:pointer;
-}
+  font-size:12px;font-weight:650;padding:8px 14px;cursor:pointer;min-height:var(--engage-control-height);}
 .application-selector-retry:hover{background:rgba(38,97,205,.55)}
 .application-selector-retry:focus-visible{outline:2px solid #b9dcff;outline-offset:2px}
 @keyframes owner-selector-spin{to{transform:rotate(360deg)}}
@@ -201,8 +200,8 @@
 }
 .application-selector-account .topbar-signout{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  min-height:38px;padding:0 12px;white-space:nowrap;cursor:pointer;
-  border:1px solid rgba(129,155,207,.30);border-radius:9px;
+  min-height:var(--engage-control-height);padding:0 12px;white-space:nowrap;cursor:pointer;
+  border:1px solid rgba(129,155,207,.30);border-radius:var(--engage-control-radius);
   background:rgba(24,35,60,.65);color:#eaf1ff;font-size:12px;font-weight:550;
   transition:background .16s ease,border-color .16s ease;
 }
@@ -219,7 +218,7 @@
 }
 @media(max-width:380px){
   .application-selector-account .topbar-user-details span{max-width:100px}
-  .application-selector-account .topbar-signout{padding:0 9px}
+  .application-selector-account .topbar-signout{padding:0 9px;min-height:var(--engage-control-height);}
 }
 
 
